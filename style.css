@@ -1,0 +1,20 @@
+.container{
+  display: flex;
+}
+
+.card{
+  width: 16rem;
+  height: 360px;
+  border: 15px;
+  box-shadow: 2px 2px 12px maroon;
+  overflow: hidden;
+  margin: 20px;
+}
+
+.card_img{
+  width: 100%;
+  display: block;
+  height: 200px ;
+  
+
+}
